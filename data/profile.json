@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "username": "Dipesh-Katuwal",
-  "updated_at": "2026-11-28T07:44:11+00:00",
-  "contributions_last_year": 114,
-  "contributions_since_joining": 115,
+  "updated_at": "2026-11-29T07:23:00+00:00",
+  "contributions_last_year": 116,
+  "contributions_since_joining": 117,
   "contributions_by_year": [
     {
       "year": 2024,
@@ -17,12 +17,12 @@
     },
     {
       "year": 2026,
-      "contributions": 114,
-      "source": "https://github.com/users/Dipesh-Katuwal/contributions?from=2026-01-01&to=2026-11-28"
+      "contributions": 116,
+      "source": "https://github.com/users/Dipesh-Katuwal/contributions?from=2026-01-01&to=2026-11-29"
     }
   ],
   "joined_year": 2024,
-  "active_days_in_grid": 38,
+  "active_days_in_grid": 39,
   "public_repositories": 12,
   "repositories": [
     "AiResumeAnalyzer",
@@ -44,15 +44,15 @@
   "public_pull_requests": 0,
   "public_issues": 0,
   "streak": {
-    "current": 5,
-    "longest_in_grid": 5,
-    "as_of": "2026-11-28",
+    "current": 6,
+    "longest_in_grid": 6,
+    "as_of": "2026-11-29",
     "timezone": "UTC"
   },
   "languages": {
-    "JavaScript": 1497448,
-    "CSS": 119905,
-    "Java": 70079,
+    "JavaScript": 1530347,
+    "Java": 196560,
+    "CSS": 126285,
     "TypeScript": 60169,
     "C": 28482,
     "HTML": 5734,
@@ -79,7 +79,7 @@
       "language": "Java",
       "stars": 0,
       "forks": 0,
-      "pushed_at": "2026-11-28T03:38:55Z",
+      "pushed_at": "2026-11-28T18:32:48Z",
       "archived": false,
       "demo_url": null,
       "demo_source": null
@@ -137,7 +137,7 @@
     {
       "repository": "BillingSoftware",
       "url": "https://github.com/Dipesh-Katuwal/BillingSoftware",
-      "pushed_at": "2026-11-28T03:38:55Z",
+      "pushed_at": "2026-11-28T18:32:48Z",
       "language": "Java"
     },
     {
@@ -157,8 +157,22 @@
     {
       "type": "PushEvent",
       "repository": "Dipesh-Katuwal/BillingSoftware",
+      "created_at": "2026-11-26T16:12:26Z",
+      "url": "https://github.com/Dipesh-Katuwal/BillingSoftware/commit/9be05f29859297f94315ef84d8f1ab104154a90d",
+      "summary": "Pushed to main"
+    },
+    {
+      "type": "PushEvent",
+      "repository": "Dipesh-Katuwal/BillingSoftware",
       "created_at": "2026-11-26T16:07:55Z",
       "url": "https://github.com/Dipesh-Katuwal/BillingSoftware/commit/3158c35d1671ef8ee52dd6174a3ee3b480f243a1",
+      "summary": "Pushed to main"
+    },
+    {
+      "type": "PushEvent",
+      "repository": "Dipesh-Katuwal/BillingSoftware",
+      "created_at": "2026-11-26T15:29:49Z",
+      "url": "https://github.com/Dipesh-Katuwal/BillingSoftware/commit/450a7f3284073f905cc6a96d343b172ecbd3a5b0",
       "summary": "Pushed to main"
     },
     {
@@ -167,25 +181,11 @@
       "created_at": "2026-11-26T10:15:31Z",
       "url": "https://github.com/Dipesh-Katuwal/BillingSoftware/commit/904d7dea833ff7166127cef3ca1647676e0c9399",
       "summary": "Pushed to main"
-    },
-    {
-      "type": "PushEvent",
-      "repository": "Dipesh-Katuwal/Dipesh-Katuwal",
-      "created_at": "2026-11-25T12:51:21Z",
-      "url": "https://github.com/Dipesh-Katuwal/Dipesh-Katuwal/commit/85941e0f2ce2a61f83a76a43283f7c173f27dc90",
-      "summary": "Pushed to main"
-    },
-    {
-      "type": "PushEvent",
-      "repository": "Dipesh-Katuwal/Dipesh-Katuwal",
-      "created_at": "2026-11-25T12:37:26Z",
-      "url": "https://github.com/Dipesh-Katuwal/Dipesh-Katuwal/commit/4ee6f022eaa50c36ece20b9a4fee9342f1326901",
-      "summary": "Pushed to main"
     }
   ],
-  "events_returned_in_30_days": 9,
-  "calendar_start": "2025-11-23",
-  "calendar_end": "2026-11-28",
+  "events_returned_in_30_days": 10,
+  "calendar_start": "2025-11-30",
+  "calendar_end": "2026-11-29",
   "sources": [
     "https://api.github.com/users/Dipesh-Katuwal",
     "https://api.github.com/users/Dipesh-Katuwal/repos",
@@ -195,34 +195,6 @@
     "https://api.github.com/search/issues"
   ],
   "days": [
-    {
-      "date": "2025-11-23",
-      "level": 0
-    },
-    {
-      "date": "2025-11-24",
-      "level": 0
-    },
-    {
-      "date": "2025-11-25",
-      "level": 0
-    },
-    {
-      "date": "2025-11-26",
-      "level": 0
-    },
-    {
-      "date": "2025-11-27",
-      "level": 0
-    },
-    {
-      "date": "2025-11-28",
-      "level": 0
-    },
-    {
-      "date": "2025-11-29",
-      "level": 0
-    },
     {
       "date": "2025-11-30",
       "level": 0
@@ -1677,6 +1649,10 @@
     },
     {
       "date": "2026-11-28",
+      "level": 1
+    },
+    {
+      "date": "2026-11-29",
       "level": 1
     }
   ]
