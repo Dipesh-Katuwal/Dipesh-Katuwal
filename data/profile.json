@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "username": "Dipesh-Katuwal",
-  "updated_at": "2026-11-29T07:23:00+00:00",
-  "contributions_last_year": 116,
-  "contributions_since_joining": 117,
+  "updated_at": "2026-11-30T08:15:13+00:00",
+  "contributions_last_year": 117,
+  "contributions_since_joining": 118,
   "contributions_by_year": [
     {
       "year": 2024,
@@ -17,8 +17,8 @@
     },
     {
       "year": 2026,
-      "contributions": 116,
-      "source": "https://github.com/users/Dipesh-Katuwal/contributions?from=2026-01-01&to=2026-11-29"
+      "contributions": 117,
+      "source": "https://github.com/users/Dipesh-Katuwal/contributions?from=2026-01-01&to=2026-11-30"
     }
   ],
   "joined_year": 2024,
@@ -46,13 +46,13 @@
   "streak": {
     "current": 6,
     "longest_in_grid": 6,
-    "as_of": "2026-11-29",
+    "as_of": "2026-11-30",
     "timezone": "UTC"
   },
   "languages": {
     "JavaScript": 1530347,
     "Java": 196560,
-    "CSS": 126285,
+    "CSS": 126885,
     "TypeScript": 60169,
     "C": 28482,
     "HTML": 5734,
@@ -79,7 +79,7 @@
       "language": "Java",
       "stars": 0,
       "forks": 0,
-      "pushed_at": "2026-11-28T18:32:48Z",
+      "pushed_at": "2026-11-29T17:08:55Z",
       "archived": false,
       "demo_url": null,
       "demo_source": null
@@ -137,7 +137,7 @@
     {
       "repository": "BillingSoftware",
       "url": "https://github.com/Dipesh-Katuwal/BillingSoftware",
-      "pushed_at": "2026-11-28T18:32:48Z",
+      "pushed_at": "2026-11-29T17:08:55Z",
       "language": "Java"
     },
     {
@@ -154,6 +154,13 @@
     }
   ],
   "recent_events": [
+    {
+      "type": "PushEvent",
+      "repository": "Dipesh-Katuwal/BillingSoftware",
+      "created_at": "2026-11-27T15:15:42Z",
+      "url": "https://github.com/Dipesh-Katuwal/BillingSoftware/commit/4f95af7ed8a30e31f9ede97b4057bbf5925a2a32",
+      "summary": "Pushed to main"
+    },
     {
       "type": "PushEvent",
       "repository": "Dipesh-Katuwal/BillingSoftware",
@@ -174,18 +181,11 @@
       "created_at": "2026-11-26T15:29:49Z",
       "url": "https://github.com/Dipesh-Katuwal/BillingSoftware/commit/450a7f3284073f905cc6a96d343b172ecbd3a5b0",
       "summary": "Pushed to main"
-    },
-    {
-      "type": "PushEvent",
-      "repository": "Dipesh-Katuwal/BillingSoftware",
-      "created_at": "2026-11-26T10:15:31Z",
-      "url": "https://github.com/Dipesh-Katuwal/BillingSoftware/commit/904d7dea833ff7166127cef3ca1647676e0c9399",
-      "summary": "Pushed to main"
     }
   ],
-  "events_returned_in_30_days": 10,
+  "events_returned_in_30_days": 11,
   "calendar_start": "2025-11-30",
-  "calendar_end": "2026-11-29",
+  "calendar_end": "2026-11-30",
   "sources": [
     "https://api.github.com/users/Dipesh-Katuwal",
     "https://api.github.com/users/Dipesh-Katuwal/repos",
@@ -1654,6 +1654,10 @@
     {
       "date": "2026-11-29",
       "level": 1
+    },
+    {
+      "date": "2026-11-30",
+      "level": 0
     }
   ]
 }

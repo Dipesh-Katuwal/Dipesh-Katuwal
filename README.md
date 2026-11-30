@@ -31,7 +31,7 @@ I'm a software engineering student interested in full-stack development, backend
 
 <p align="center">
 <a href="https://github.com/Dipesh-Katuwal/BillingSoftware">
-<img src="assets/generated/project-billingsoftware.svg" width="400" alt="BillingSoftware: A retail billing application with a React interface, Spring Boot backend, and secure authentication. Primary language: Java. 0 stars; 0 forks. Pushed 28 Nov 2026. Open repository.">
+<img src="assets/generated/project-billingsoftware.svg" width="400" alt="BillingSoftware: A retail billing application with a React interface, Spring Boot backend, and secure authentication. Primary language: Java. 0 stars; 0 forks. Pushed 29 Nov 2026. Open repository.">
 </a>
 &nbsp;
 <a href="https://github.com/Dipesh-Katuwal/AiResumeAnalyzer">
@@ -72,12 +72,12 @@ I'm a software engineering student interested in full-stack development, backend
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/generated/statistics-mobile.svg">
-  <img src="assets/generated/statistics.svg" width="960" alt="117 contributions since joining in 2024, 12 public repositories, 5 followers, 6 following, 1 stars on original public repositories, 0 public pull requests, 0 public issues, and a 6-day current streak. Snapshot 29 Nov 2026 UTC.">
+  <img src="assets/generated/statistics.svg" width="960" alt="118 contributions since joining in 2024, 12 public repositories, 5 followers, 6 following, 1 stars on original public repositories, 0 public pull requests, 0 public issues, and a 6-day current streak. Snapshot 30 Nov 2026 UTC.">
 </picture>
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/generated/languages-mobile.svg">
-  <img src="assets/generated/languages.svg" width="960" alt="Most-used languages by public source-code bytes: JavaScript 78.6%, Java 10.1%, CSS 6.5%, TypeScript 3.1%, C 1.5%, Other 0.3%. Excludes forks and generated profile code; not a proficiency rating.">
+  <img src="assets/generated/languages.svg" width="960" alt="Most-used languages by public source-code bytes: JavaScript 78.5%, Java 10.1%, CSS 6.5%, TypeScript 3.1%, C 1.5%, Other 0.3%. Excludes forks and generated profile code; not a proficiency rating.">
 </picture>
 
 ## Contribution history
@@ -90,10 +90,10 @@ I'm a software engineering student interested in full-stack development, backend
   <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/generated/calendar-mobile-light.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/generated/calendar-light.svg">
   <source media="(max-width: 600px)" srcset="assets/generated/calendar-mobile.svg">
-  <img src="assets/generated/calendar.svg" width="960" alt="116 contributions in the last year; 39 active days and longest streak of 6 days in the displayed calendar. Real GitHub intensity levels with month and weekday labels.">
+  <img src="assets/generated/calendar.svg" width="960" alt="117 contributions in the last year; 39 active days and longest streak of 6 days in the displayed calendar. Real GitHub intensity levels with month and weekday labels.">
 </picture>
 
-**Contributions by year:** [2024: 1](https://github.com/Dipesh-Katuwal?tab=overview&from=2024-01-01&to=2024-12-31) · [2025: 0](https://github.com/Dipesh-Katuwal?tab=overview&from=2025-01-01&to=2025-12-31) · [2026: 116](https://github.com/Dipesh-Katuwal?tab=overview&from=2026-01-01&to=2026-12-31)
+**Contributions by year:** [2024: 1](https://github.com/Dipesh-Katuwal?tab=overview&from=2024-01-01&to=2024-12-31) · [2025: 0](https://github.com/Dipesh-Katuwal?tab=overview&from=2025-01-01&to=2025-12-31) · [2026: 117](https://github.com/Dipesh-Katuwal?tab=overview&from=2026-01-01&to=2026-12-31)
 
 [Open GitHub contribution history](https://github.com/Dipesh-Katuwal?tab=overview) · [Static calendar](assets/generated/calendar-static.svg)
 
@@ -109,16 +109,16 @@ I'm a software engineering student interested in full-stack development, backend
 
 **Repository updates**
 
-- 2026-11-28 — [BillingSoftware](https://github.com/Dipesh-Katuwal/BillingSoftware)
+- 2026-11-29 — [BillingSoftware](https://github.com/Dipesh-Katuwal/BillingSoftware)
 - 2026-10-10 — [EMS](https://github.com/Dipesh-Katuwal/EMS)
 - 2026-10-01 — [DarazClone](https://github.com/Dipesh-Katuwal/DarazClone)
 
 **Public events returned in the last 30 days**
 
+- 2026-11-27 — [Pushed to main · Dipesh-Katuwal/BillingSoftware](https://github.com/Dipesh-Katuwal/BillingSoftware/commit/4f95af7ed8a30e31f9ede97b4057bbf5925a2a32)
 - 2026-11-26 — [Pushed to main · Dipesh-Katuwal/BillingSoftware](https://github.com/Dipesh-Katuwal/BillingSoftware/commit/9be05f29859297f94315ef84d8f1ab104154a90d)
 - 2026-11-26 — [Pushed to main · Dipesh-Katuwal/BillingSoftware](https://github.com/Dipesh-Katuwal/BillingSoftware/commit/3158c35d1671ef8ee52dd6174a3ee3b480f243a1)
 - 2026-11-26 — [Pushed to main · Dipesh-Katuwal/BillingSoftware](https://github.com/Dipesh-Katuwal/BillingSoftware/commit/450a7f3284073f905cc6a96d343b172ecbd3a5b0)
-- 2026-11-26 — [Pushed to main · Dipesh-Katuwal/BillingSoftware](https://github.com/Dipesh-Katuwal/BillingSoftware/commit/904d7dea833ff7166127cef3ca1647676e0c9399)
 
 </details>
 
@@ -131,4 +131,4 @@ I'm a software engineering student interested in full-stack development, backend
 
 [GitHub](https://github.com/Dipesh-Katuwal)
 
-<sub>Public GitHub snapshot · Updated 29 Nov 2026 UTC · Generated daily; GitHub may cache images.</sub>
+<sub>Public GitHub snapshot · Updated 30 Nov 2026 UTC · Generated daily; GitHub may cache images.</sub>
