@@ -72,7 +72,7 @@ I'm a software engineering student interested in full-stack development, backend
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/generated/statistics-mobile.svg">
-  <img src="assets/generated/statistics.svg" width="960" alt="118 contributions since joining in 2024, 12 public repositories, 5 followers, 6 following, 1 stars on original public repositories, 0 public pull requests, 0 public issues, and a 6-day current streak. Snapshot 30 Nov 2026 UTC.">
+  <img src="assets/generated/statistics.svg" width="960" alt="118 contributions since joining in 2024, 12 public repositories, 5 followers, 6 following, 1 stars on original public repositories, 0 public pull requests, 0 public issues, and a 0-day current streak. Snapshot 01 Dec 2026 UTC.">
 </picture>
 
 <picture>
@@ -115,10 +115,10 @@ I'm a software engineering student interested in full-stack development, backend
 
 **Public events returned in the last 30 days**
 
+- 2026-11-28 — [Pushed to main · Dipesh-Katuwal/BillingSoftware](https://github.com/Dipesh-Katuwal/BillingSoftware/commit/1e7af04d2f6487cc3523c2585eea99522025d09a)
+- 2026-11-28 — [Pushed to main · Dipesh-Katuwal/BillingSoftware](https://github.com/Dipesh-Katuwal/BillingSoftware/commit/404e906c7f4cc1dff2f48ba6a3efab81c9cb6cfb)
+- 2026-11-28 — [Pushed to main · Dipesh-Katuwal/BillingSoftware](https://github.com/Dipesh-Katuwal/BillingSoftware/commit/17df1cfba85740f4214befa85dbb7cc6114d2b33)
 - 2026-11-27 — [Pushed to main · Dipesh-Katuwal/BillingSoftware](https://github.com/Dipesh-Katuwal/BillingSoftware/commit/4f95af7ed8a30e31f9ede97b4057bbf5925a2a32)
-- 2026-11-26 — [Pushed to main · Dipesh-Katuwal/BillingSoftware](https://github.com/Dipesh-Katuwal/BillingSoftware/commit/9be05f29859297f94315ef84d8f1ab104154a90d)
-- 2026-11-26 — [Pushed to main · Dipesh-Katuwal/BillingSoftware](https://github.com/Dipesh-Katuwal/BillingSoftware/commit/3158c35d1671ef8ee52dd6174a3ee3b480f243a1)
-- 2026-11-26 — [Pushed to main · Dipesh-Katuwal/BillingSoftware](https://github.com/Dipesh-Katuwal/BillingSoftware/commit/450a7f3284073f905cc6a96d343b172ecbd3a5b0)
 
 </details>
 
@@ -131,4 +131,4 @@ I'm a software engineering student interested in full-stack development, backend
 
 [GitHub](https://github.com/Dipesh-Katuwal)
 
-<sub>Public GitHub snapshot · Updated 30 Nov 2026 UTC · Generated daily; GitHub may cache images.</sub>
+<sub>Public GitHub snapshot · Updated 01 Dec 2026 UTC · Generated daily; GitHub may cache images.</sub>
