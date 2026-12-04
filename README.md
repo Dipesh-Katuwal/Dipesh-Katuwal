@@ -72,7 +72,7 @@ I'm a software engineering student interested in full-stack development, backend
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/generated/statistics-mobile.svg">
-  <img src="assets/generated/statistics.svg" width="960" alt="119 contributions since joining in 2024, 12 public repositories, 5 followers, 6 following, 1 stars on original public repositories, 0 public pull requests, 0 public issues, and a 1-day current streak. Snapshot 02 Dec 2026 UTC.">
+  <img src="assets/generated/statistics.svg" width="960" alt="120 contributions since joining in 2024, 12 public repositories, 5 followers, 6 following, 1 stars on original public repositories, 0 public pull requests, 0 public issues, and a 1-day current streak. Snapshot 04 Dec 2026 UTC.">
 </picture>
 
 <picture>
@@ -90,10 +90,10 @@ I'm a software engineering student interested in full-stack development, backend
   <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/generated/calendar-mobile-light.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/generated/calendar-light.svg">
   <source media="(max-width: 600px)" srcset="assets/generated/calendar-mobile.svg">
-  <img src="assets/generated/calendar.svg" width="960" alt="118 contributions in the last year; 40 active days and longest streak of 6 days in the displayed calendar. Real GitHub intensity levels with month and weekday labels.">
+  <img src="assets/generated/calendar.svg" width="960" alt="119 contributions in the last year; 41 active days and longest streak of 6 days in the displayed calendar. Real GitHub intensity levels with month and weekday labels.">
 </picture>
 
-**Contributions by year:** [2024: 1](https://github.com/Dipesh-Katuwal?tab=overview&from=2024-01-01&to=2024-12-31) · [2025: 0](https://github.com/Dipesh-Katuwal?tab=overview&from=2025-01-01&to=2025-12-31) · [2026: 118](https://github.com/Dipesh-Katuwal?tab=overview&from=2026-01-01&to=2026-12-31)
+**Contributions by year:** [2024: 1](https://github.com/Dipesh-Katuwal?tab=overview&from=2024-01-01&to=2024-12-31) · [2025: 0](https://github.com/Dipesh-Katuwal?tab=overview&from=2025-01-01&to=2025-12-31) · [2026: 119](https://github.com/Dipesh-Katuwal?tab=overview&from=2026-01-01&to=2026-12-31)
 
 [Open GitHub contribution history](https://github.com/Dipesh-Katuwal?tab=overview) · [Static calendar](assets/generated/calendar-static.svg)
 
@@ -131,4 +131,4 @@ I'm a software engineering student interested in full-stack development, backend
 
 [GitHub](https://github.com/Dipesh-Katuwal)
 
-<sub>Public GitHub snapshot · Updated 02 Dec 2026 UTC · Generated daily; GitHub may cache images.</sub>
+<sub>Public GitHub snapshot · Updated 04 Dec 2026 UTC · Generated daily; GitHub may cache images.</sub>
