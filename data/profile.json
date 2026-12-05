@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "username": "Dipesh-Katuwal",
-  "updated_at": "2026-12-04T01:03:09+00:00",
+  "updated_at": "2026-12-05T07:41:54+00:00",
   "contributions_last_year": 119,
   "contributions_since_joining": 120,
   "contributions_by_year": [
@@ -18,7 +18,7 @@
     {
       "year": 2026,
       "contributions": 119,
-      "source": "https://github.com/users/Dipesh-Katuwal/contributions?from=2026-01-01&to=2026-12-04"
+      "source": "https://github.com/users/Dipesh-Katuwal/contributions?from=2026-01-01&to=2026-12-05"
     }
   ],
   "joined_year": 2024,
@@ -44,9 +44,9 @@
   "public_pull_requests": 0,
   "public_issues": 0,
   "streak": {
-    "current": 1,
+    "current": 0,
     "longest_in_grid": 6,
-    "as_of": "2026-12-04",
+    "as_of": "2026-12-05",
     "timezone": "UTC"
   },
   "languages": {
@@ -185,7 +185,7 @@
   ],
   "events_returned_in_30_days": 14,
   "calendar_start": "2025-11-30",
-  "calendar_end": "2026-12-04",
+  "calendar_end": "2026-12-05",
   "sources": [
     "https://api.github.com/users/Dipesh-Katuwal",
     "https://api.github.com/users/Dipesh-Katuwal/repos",
@@ -1673,6 +1673,10 @@
     },
     {
       "date": "2026-12-04",
+      "level": 0
+    },
+    {
+      "date": "2026-12-05",
       "level": 0
     }
   ]
