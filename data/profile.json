@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "username": "Dipesh-Katuwal",
-  "updated_at": "2026-12-07T08:02:39+00:00",
-  "contributions_last_year": 125,
-  "contributions_since_joining": 126,
+  "updated_at": "2026-12-08T10:54:25+00:00",
+  "contributions_last_year": 129,
+  "contributions_since_joining": 130,
   "contributions_by_year": [
     {
       "year": 2024,
@@ -17,12 +17,12 @@
     },
     {
       "year": 2026,
-      "contributions": 125,
-      "source": "https://github.com/users/Dipesh-Katuwal/contributions?from=2026-01-01&to=2026-12-07"
+      "contributions": 129,
+      "source": "https://github.com/users/Dipesh-Katuwal/contributions?from=2026-01-01&to=2026-12-08"
     }
   ],
   "joined_year": 2024,
-  "active_days_in_grid": 43,
+  "active_days_in_grid": 45,
   "public_repositories": 12,
   "repositories": [
     "AiResumeAnalyzer",
@@ -44,9 +44,9 @@
   "public_pull_requests": 0,
   "public_issues": 0,
   "streak": {
-    "current": 1,
+    "current": 3,
     "longest_in_grid": 6,
-    "as_of": "2026-12-07",
+    "as_of": "2026-12-08",
     "timezone": "UTC"
   },
   "languages": {
@@ -185,7 +185,7 @@
   ],
   "events_returned_in_30_days": 14,
   "calendar_start": "2025-12-07",
-  "calendar_end": "2026-12-07",
+  "calendar_end": "2026-12-08",
   "sources": [
     "https://api.github.com/users/Dipesh-Katuwal",
     "https://api.github.com/users/Dipesh-Katuwal/repos",
@@ -1657,7 +1657,11 @@
     },
     {
       "date": "2026-12-07",
-      "level": 0
+      "level": 2
+    },
+    {
+      "date": "2026-12-08",
+      "level": 1
     }
   ]
 }
