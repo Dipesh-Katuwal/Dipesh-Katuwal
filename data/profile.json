@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "username": "Dipesh-Katuwal",
-  "updated_at": "2026-12-08T10:54:25+00:00",
-  "contributions_last_year": 129,
-  "contributions_since_joining": 130,
+  "updated_at": "2026-12-09T11:15:52+00:00",
+  "contributions_last_year": 130,
+  "contributions_since_joining": 131,
   "contributions_by_year": [
     {
       "year": 2024,
@@ -17,8 +17,8 @@
     },
     {
       "year": 2026,
-      "contributions": 129,
-      "source": "https://github.com/users/Dipesh-Katuwal/contributions?from=2026-01-01&to=2026-12-08"
+      "contributions": 130,
+      "source": "https://github.com/users/Dipesh-Katuwal/contributions?from=2026-01-01&to=2026-12-09"
     }
   ],
   "joined_year": 2024,
@@ -39,14 +39,14 @@
     "React-BeginnerProjects"
   ],
   "followers": 5,
-  "following": 6,
+  "following": 5,
   "stars_on_original_repos": 1,
   "public_pull_requests": 0,
   "public_issues": 0,
   "streak": {
     "current": 3,
     "longest_in_grid": 6,
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-09",
     "timezone": "UTC"
   },
   "languages": {
@@ -185,7 +185,7 @@
   ],
   "events_returned_in_30_days": 14,
   "calendar_start": "2025-12-07",
-  "calendar_end": "2026-12-08",
+  "calendar_end": "2026-12-09",
   "sources": [
     "https://api.github.com/users/Dipesh-Katuwal",
     "https://api.github.com/users/Dipesh-Katuwal/repos",
@@ -1662,6 +1662,10 @@
     {
       "date": "2026-12-08",
       "level": 1
+    },
+    {
+      "date": "2026-12-09",
+      "level": 0
     }
   ]
 }
