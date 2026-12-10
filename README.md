@@ -72,7 +72,7 @@ I'm a software engineering student interested in full-stack development, backend
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/generated/statistics-mobile.svg">
-  <img src="assets/generated/statistics.svg" width="960" alt="131 contributions since joining in 2024, 12 public repositories, 5 followers, 5 following, 1 stars on original public repositories, 0 public pull requests, 0 public issues, and a 3-day current streak. Snapshot 09 Dec 2026 UTC.">
+  <img src="assets/generated/statistics.svg" width="960" alt="131 contributions since joining in 2024, 12 public repositories, 5 followers, 5 following, 1 stars on original public repositories, 0 public pull requests, 0 public issues, and a 0-day current streak. Snapshot 10 Dec 2026 UTC.">
 </picture>
 
 <picture>
@@ -131,4 +131,4 @@ I'm a software engineering student interested in full-stack development, backend
 
 [GitHub](https://github.com/Dipesh-Katuwal)
 
-<sub>Public GitHub snapshot · Updated 09 Dec 2026 UTC · Generated daily; GitHub may cache images.</sub>
+<sub>Public GitHub snapshot · Updated 10 Dec 2026 UTC · Generated daily; GitHub may cache images.</sub>
