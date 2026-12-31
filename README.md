@@ -72,12 +72,12 @@ I'm a software engineering student interested in full-stack development, backend
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/generated/statistics-mobile.svg">
-  <img src="assets/generated/statistics.svg" width="960" alt="151 contributions since joining in 2024, 12 public repositories, 5 followers, 5 following, 1 stars on original public repositories, 0 public pull requests, 0 public issues, and a 0-day current streak. Snapshot 30 Dec 2026 UTC.">
+  <img src="assets/generated/statistics.svg" width="960" alt="155 contributions since joining in 2024, 13 public repositories, 5 followers, 5 following, 1 stars on original public repositories, 0 public pull requests, 0 public issues, and a 2-day current streak. Snapshot 31 Dec 2026 UTC.">
 </picture>
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/generated/languages-mobile.svg">
-  <img src="assets/generated/languages.svg" width="960" alt="Most-used languages by public source-code bytes: JavaScript 78.5%, Java 10.1%, CSS 6.5%, TypeScript 3.1%, C 1.5%, Other 0.3%. Excludes forks and generated profile code; not a proficiency rating.">
+  <img src="assets/generated/languages.svg" width="960" alt="Most-used languages by public source-code bytes: JavaScript 78.4%, Java 10.2%, CSS 6.5%, TypeScript 3.1%, C 1.5%, Other 0.3%. Excludes forks and generated profile code; not a proficiency rating.">
 </picture>
 
 ## Contribution history
@@ -90,10 +90,10 @@ I'm a software engineering student interested in full-stack development, backend
   <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/generated/calendar-mobile-light.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/generated/calendar-light.svg">
   <source media="(max-width: 600px)" srcset="assets/generated/calendar-mobile.svg">
-  <img src="assets/generated/calendar.svg" width="960" alt="150 contributions in the last year; 49 active days and longest streak of 6 days in the displayed calendar. Real GitHub intensity levels with month and weekday labels.">
+  <img src="assets/generated/calendar.svg" width="960" alt="154 contributions in the last year; 51 active days and longest streak of 6 days in the displayed calendar. Real GitHub intensity levels with month and weekday labels.">
 </picture>
 
-**Contributions by year:** [2024: 1](https://github.com/Dipesh-Katuwal?tab=overview&from=2024-01-01&to=2024-12-31) · [2025: 0](https://github.com/Dipesh-Katuwal?tab=overview&from=2025-01-01&to=2025-12-31) · [2026: 150](https://github.com/Dipesh-Katuwal?tab=overview&from=2026-01-01&to=2026-12-31)
+**Contributions by year:** [2024: 1](https://github.com/Dipesh-Katuwal?tab=overview&from=2024-01-01&to=2024-12-31) · [2025: 0](https://github.com/Dipesh-Katuwal?tab=overview&from=2025-01-01&to=2025-12-31) · [2026: 154](https://github.com/Dipesh-Katuwal?tab=overview&from=2026-01-01&to=2026-12-31)
 
 [Open GitHub contribution history](https://github.com/Dipesh-Katuwal?tab=overview) · [Static calendar](assets/generated/calendar-static.svg)
 
@@ -109,9 +109,9 @@ I'm a software engineering student interested in full-stack development, backend
 
 **Repository updates**
 
+- 2026-12-31 — [AI-HelpDesk](https://github.com/Dipesh-Katuwal/AI-HelpDesk)
 - 2026-11-29 — [BillingSoftware](https://github.com/Dipesh-Katuwal/BillingSoftware)
 - 2026-10-10 — [EMS](https://github.com/Dipesh-Katuwal/EMS)
-- 2026-10-01 — [DarazClone](https://github.com/Dipesh-Katuwal/DarazClone)
 
 **Public events returned in the last 30 days**
 
@@ -128,4 +128,4 @@ No public events returned in this window.
 
 [GitHub](https://github.com/Dipesh-Katuwal)
 
-<sub>Public GitHub snapshot · Updated 30 Dec 2026 UTC · Generated daily; GitHub may cache images.</sub>
+<sub>Public GitHub snapshot · Updated 31 Dec 2026 UTC · Generated daily; GitHub may cache images.</sub>

@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "username": "Dipesh-Katuwal",
-  "updated_at": "2026-12-30T06:17:46+00:00",
-  "contributions_last_year": 150,
-  "contributions_since_joining": 151,
+  "updated_at": "2026-12-31T06:14:44+00:00",
+  "contributions_last_year": 154,
+  "contributions_since_joining": 155,
   "contributions_by_year": [
     {
       "year": 2024,
@@ -17,14 +17,15 @@
     },
     {
       "year": 2026,
-      "contributions": 150,
-      "source": "https://github.com/users/Dipesh-Katuwal/contributions?from=2026-01-01&to=2026-12-30"
+      "contributions": 154,
+      "source": "https://github.com/users/Dipesh-Katuwal/contributions?from=2026-01-01&to=2026-12-31"
     }
   ],
   "joined_year": 2024,
-  "active_days_in_grid": 49,
-  "public_repositories": 12,
+  "active_days_in_grid": 51,
+  "public_repositories": 13,
   "repositories": [
+    "AI-HelpDesk",
     "AiResumeAnalyzer",
     "BillingSoftware",
     "CryptoWebsite",
@@ -44,14 +45,14 @@
   "public_pull_requests": 0,
   "public_issues": 0,
   "streak": {
-    "current": 0,
+    "current": 2,
     "longest_in_grid": 6,
-    "as_of": "2026-12-30",
+    "as_of": "2026-12-31",
     "timezone": "UTC"
   },
   "languages": {
     "JavaScript": 1530347,
-    "Java": 196560,
+    "Java": 200095,
     "CSS": 126885,
     "TypeScript": 60169,
     "C": 28482,
@@ -59,6 +60,7 @@
     "Dockerfile": 600
   },
   "language_repositories": [
+    "AI-HelpDesk",
     "BillingSoftware",
     "EMS",
     "DarazClone",
@@ -135,6 +137,12 @@
   },
   "recent_updates": [
     {
+      "repository": "AI-HelpDesk",
+      "url": "https://github.com/Dipesh-Katuwal/AI-HelpDesk",
+      "pushed_at": "2026-12-31T01:04:07Z",
+      "language": "Java"
+    },
+    {
       "repository": "BillingSoftware",
       "url": "https://github.com/Dipesh-Katuwal/BillingSoftware",
       "pushed_at": "2026-11-29T17:08:55Z",
@@ -145,18 +153,12 @@
       "url": "https://github.com/Dipesh-Katuwal/EMS",
       "pushed_at": "2026-10-10T20:01:32Z",
       "language": "JavaScript"
-    },
-    {
-      "repository": "DarazClone",
-      "url": "https://github.com/Dipesh-Katuwal/DarazClone",
-      "pushed_at": "2026-10-01T02:57:47Z",
-      "language": "Java"
     }
   ],
   "recent_events": [],
   "events_returned_in_30_days": 0,
   "calendar_start": "2025-12-28",
-  "calendar_end": "2026-12-30",
+  "calendar_end": "2026-12-31",
   "sources": [
     "https://api.github.com/users/Dipesh-Katuwal",
     "https://api.github.com/users/Dipesh-Katuwal/repos",
@@ -1636,7 +1638,11 @@
     },
     {
       "date": "2026-12-30",
-      "level": 0
+      "level": 1
+    },
+    {
+      "date": "2026-12-31",
+      "level": 2
     }
   ]
 }
