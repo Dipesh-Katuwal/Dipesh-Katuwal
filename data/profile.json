@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "username": "Dipesh-Katuwal",
-  "updated_at": "2026-12-31T06:14:44+00:00",
-  "contributions_last_year": 154,
-  "contributions_since_joining": 155,
+  "updated_at": "2027-01-01T06:48:58+00:00",
+  "contributions_last_year": 155,
+  "contributions_since_joining": 156,
   "contributions_by_year": [
     {
       "year": 2024,
@@ -17,8 +17,13 @@
     },
     {
       "year": 2026,
-      "contributions": 154,
+      "contributions": 155,
       "source": "https://github.com/users/Dipesh-Katuwal/contributions?from=2026-01-01&to=2026-12-31"
+    },
+    {
+      "year": 2027,
+      "contributions": 0,
+      "source": "https://github.com/users/Dipesh-Katuwal/contributions?from=2027-01-01&to=2027-01-01"
     }
   ],
   "joined_year": 2024,
@@ -47,12 +52,12 @@
   "streak": {
     "current": 2,
     "longest_in_grid": 6,
-    "as_of": "2026-12-31",
+    "as_of": "2027-01-01",
     "timezone": "UTC"
   },
   "languages": {
     "JavaScript": 1530347,
-    "Java": 200095,
+    "Java": 204443,
     "CSS": 126885,
     "TypeScript": 60169,
     "C": 28482,
@@ -139,7 +144,7 @@
     {
       "repository": "AI-HelpDesk",
       "url": "https://github.com/Dipesh-Katuwal/AI-HelpDesk",
-      "pushed_at": "2026-12-31T01:04:07Z",
+      "pushed_at": "2026-12-31T09:32:09Z",
       "language": "Java"
     },
     {
@@ -155,10 +160,25 @@
       "language": "JavaScript"
     }
   ],
-  "recent_events": [],
-  "events_returned_in_30_days": 0,
+  "recent_events": [
+    {
+      "type": "PushEvent",
+      "repository": "Dipesh-Katuwal/AI-HelpDesk",
+      "created_at": "2026-12-31T01:04:08Z",
+      "url": "https://github.com/Dipesh-Katuwal/AI-HelpDesk/commit/79cd57ac63ab536e152c41bee1f04f5b9826d04a",
+      "summary": "Pushed to main"
+    },
+    {
+      "type": "PushEvent",
+      "repository": "Dipesh-Katuwal/AI-HelpDesk",
+      "created_at": "2026-12-30T23:42:32Z",
+      "url": "https://github.com/Dipesh-Katuwal/AI-HelpDesk/commit/faad4395a7fd1274e8cbc3ab3c1152878d6d72e2",
+      "summary": "Pushed to main"
+    }
+  ],
+  "events_returned_in_30_days": 2,
   "calendar_start": "2025-12-28",
-  "calendar_end": "2026-12-31",
+  "calendar_end": "2027-01-01",
   "sources": [
     "https://api.github.com/users/Dipesh-Katuwal",
     "https://api.github.com/users/Dipesh-Katuwal/repos",
@@ -1643,6 +1663,10 @@
     {
       "date": "2026-12-31",
       "level": 2
+    },
+    {
+      "date": "2027-01-01",
+      "level": 0
     }
   ]
 }
