@@ -72,12 +72,12 @@ I'm a software engineering student interested in full-stack development, backend
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/generated/statistics-mobile.svg">
-  <img src="assets/generated/statistics.svg" width="960" alt="156 contributions since joining in 2024, 13 public repositories, 5 followers, 5 following, 1 stars on original public repositories, 0 public pull requests, 0 public issues, and a 2-day current streak. Snapshot 01 Jan 2027 UTC.">
+  <img src="assets/generated/statistics.svg" width="960" alt="146 contributions since joining in 2024, 13 public repositories, 5 followers, 5 following, 1 stars on original public repositories, 0 public pull requests, 0 public issues, and a 1-day current streak. Snapshot 02 Jan 2027 UTC.">
 </picture>
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/generated/languages-mobile.svg">
-  <img src="assets/generated/languages.svg" width="960" alt="Most-used languages by public source-code bytes: JavaScript 78.2%, Java 10.4%, CSS 6.5%, TypeScript 3.1%, C 1.5%, Other 0.3%. Excludes forks and generated profile code; not a proficiency rating.">
+  <img src="assets/generated/languages.svg" width="960" alt="Most-used languages by public source-code bytes: JavaScript 77.5%, Java 10.4%, CSS 6.6%, TypeScript 3.0%, C 1.4%, Other 1.0%. Excludes forks and generated profile code; not a proficiency rating.">
 </picture>
 
 ## Contribution history
@@ -90,10 +90,10 @@ I'm a software engineering student interested in full-stack development, backend
   <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/generated/calendar-mobile-light.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/generated/calendar-light.svg">
   <source media="(max-width: 600px)" srcset="assets/generated/calendar-mobile.svg">
-  <img src="assets/generated/calendar.svg" width="960" alt="155 contributions in the last year; 51 active days and longest streak of 6 days in the displayed calendar. Real GitHub intensity levels with month and weekday labels.">
+  <img src="assets/generated/calendar.svg" width="960" alt="145 contributions in the last year; 49 active days and longest streak of 6 days in the displayed calendar. Real GitHub intensity levels with month and weekday labels.">
 </picture>
 
-**Contributions by year:** [2024: 1](https://github.com/Dipesh-Katuwal?tab=overview&from=2024-01-01&to=2024-12-31) · [2025: 0](https://github.com/Dipesh-Katuwal?tab=overview&from=2025-01-01&to=2025-12-31) · [2026: 155](https://github.com/Dipesh-Katuwal?tab=overview&from=2026-01-01&to=2026-12-31) · [2027: 0](https://github.com/Dipesh-Katuwal?tab=overview&from=2027-01-01&to=2027-12-31)
+**Contributions by year:** [2024: 1](https://github.com/Dipesh-Katuwal?tab=overview&from=2024-01-01&to=2024-12-31) · [2025: 0](https://github.com/Dipesh-Katuwal?tab=overview&from=2025-01-01&to=2025-12-31) · [2026: 143](https://github.com/Dipesh-Katuwal?tab=overview&from=2026-01-01&to=2026-12-31) · [2027: 2](https://github.com/Dipesh-Katuwal?tab=overview&from=2027-01-01&to=2027-12-31)
 
 [Open GitHub contribution history](https://github.com/Dipesh-Katuwal?tab=overview) · [Static calendar](assets/generated/calendar-static.svg)
 
@@ -109,12 +109,13 @@ I'm a software engineering student interested in full-stack development, backend
 
 **Repository updates**
 
-- 2026-12-31 — [AI-HelpDesk](https://github.com/Dipesh-Katuwal/AI-HelpDesk)
+- 2027-01-02 — [AI-HelpDesk](https://github.com/Dipesh-Katuwal/AI-HelpDesk)
 - 2026-11-29 — [BillingSoftware](https://github.com/Dipesh-Katuwal/BillingSoftware)
 - 2026-10-10 — [EMS](https://github.com/Dipesh-Katuwal/EMS)
 
 **Public events returned in the last 30 days**
 
+- 2026-12-31 — [Pushed to main · Dipesh-Katuwal/AI-HelpDesk](https://github.com/Dipesh-Katuwal/AI-HelpDesk/commit/091fd2d2933ee2ebc905c6b37f570a8aabbb656c)
 - 2026-12-31 — [Pushed to main · Dipesh-Katuwal/AI-HelpDesk](https://github.com/Dipesh-Katuwal/AI-HelpDesk/commit/79cd57ac63ab536e152c41bee1f04f5b9826d04a)
 - 2026-12-30 — [Pushed to main · Dipesh-Katuwal/AI-HelpDesk](https://github.com/Dipesh-Katuwal/AI-HelpDesk/commit/faad4395a7fd1274e8cbc3ab3c1152878d6d72e2)
 
@@ -129,4 +130,4 @@ I'm a software engineering student interested in full-stack development, backend
 
 [GitHub](https://github.com/Dipesh-Katuwal)
 
-<sub>Public GitHub snapshot · Updated 01 Jan 2027 UTC · Generated daily; GitHub may cache images.</sub>
+<sub>Public GitHub snapshot · Updated 02 Jan 2027 UTC · Generated daily; GitHub may cache images.</sub>
